@@ -32,7 +32,7 @@ Op woensdag gingen we dieper op kleuren en contrast in. Om het web toegankelijke
 ## Performance.now() dag 1
 > donderdag 27 oktober 2022
 
-Vandaag startte het web congres Performance.now(). Onze docent Krijn had vijf tickets voor enthousiaste studenten die wilde deelnemen. Ik was daar een van de vijf studenten die zich enthousiast voor had gemaakt om aan deel te nemen. Vanuit alle hoeken van de wereld kwamen mensen spreken over hoe wij onze websites sneller konden laten maken, met behulp van css en veel binnen html. Want ja, html is vooralsnog de snelste taal en duurt het minst lang op het gebied van laden. 
+Vandaag startte het web congres Performance.now(). Onze docent Krijn had vijf tickets voor enthousiaste studenten die wilde deelnemen. Ik was daar een van de vijf studenten die zich enthousiast voor had gemaakt om aan deel te nemen. Vanuit alle hoeken van de wereld kwamen mensen spreken over hoe wij onze websites sneller konden laten maken, met behulp van css en veel binnen html. Want ja, html is vooralsnog de snelste taal en duurt het minst lang op het gebied van laden. HTML is fast is mij goed bij gebleven.
 
 De sprekers kwamen van veel grote namen als Google, Microsoft. Maar ook van minder bekende namen die ook veel impact weten te maken. 
 
@@ -40,8 +40,7 @@ De sprekers kwamen van veel grote namen als Google, Microsoft. Maar ook van mind
 > vrijdag 28 oktober 2022
 
 De conferentie nam twee dagen in beslag, waarvan vandaag de laatste alweer was. 
-
-Ik heb veel op gestoken op het gebied van performance voor webpagina's. 
+Ik heb veel op gestoken op het gebied van performance voor webpagina's. Veel mensen ontmoet en geconnect op LinkedIn. Niet alleen Frontenders maar ook Backend devlopers, testers, consultants, eigenaren etc. Ik ben heel dankbaar dat ik dit event had mogen bijwonen want ik had het voor geen goud willen missen.
 
 <img width="1440" alt="Schermafbeelding 2022-11-07 om 14 44 42" src="https://user-images.githubusercontent.com/89298385/200325472-d219d66e-688b-4f8b-8f62-7f07ab46eab5.png">
 
