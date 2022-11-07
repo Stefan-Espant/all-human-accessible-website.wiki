@@ -17,8 +17,12 @@ De deeltaak die we vandaag kregen was het vinden van een non-accessible website 
 
 [Ga naar de deeltaak WCAG Audit](https://github.com/Stefan-Espant/all-human-wcag-audit)
 
-## Gekke-dingen-namaak-dinsdag
+## Gekke dingen namaak dinsdag
 > dinsdag 25 oktober 2022
+
+Vandaag begon de allereerste sessie van Cyd's Gekke dingen namaak dinsdag. 
+Een extra optionele les over hoe men bepaalde code kon schrijven op een, ik citeer, "luie manier". 
+Ze leerde ons vandaag hoe wij efficiënt code konden schrijven met de nieuwste functies binnen `html` en `css`, waarover bijvoorbeeld de clamp() functie om een responsive element te maken, zonder een media query ervoor te creëren. 
 
 ## Kleur & contrast
 > woensdag 26 oktober 2022
@@ -28,7 +32,9 @@ Op woensdag gingen we dieper op kleuren en contrast in. Om het web toegankelijke
 ## Performance.now() dag 1
 > donderdag 27 oktober 2022
 
-Vandaag startte het web congres Performance.now(). Onze docent Krijn had vijf tickets voor enthousiaste studenten die wilde deelnemen. Ik was daar een van. 
+Vandaag startte het web congres Performance.now(). Onze docent Krijn had vijf tickets voor enthousiaste studenten die wilde deelnemen. Ik was daar een van de vijf studenten die zich enthousiast voor had gemaakt om aan deel te nemen. Vanuit alle hoeken van de wereld kwamen mensen spreken over hoe wij onze websites sneller konden laten maken, met behulp van css en veel binnen html. Want ja, html is vooralsnog de snelste taal en duurt het minst lang op het gebied van laden. 
+
+De sprekers kwamen van veel grote namen als Google, Microsoft. Maar ook van minder bekende namen die ook veel impact weten te maken. 
 
 ## Performance.now() dag 2
 > vrijdag 28 oktober 2022
