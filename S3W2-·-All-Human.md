@@ -23,8 +23,19 @@ De deeltaak die we vandaag kregen was het vinden van een non-accessible website 
 ## Kleur & contrast
 > woensdag 26 oktober 2022
 
+Op woensdag gingen we dieper op kleuren en contrast in. Om het web toegankelijker te maken op visueel gebied, is dit item een hoofdrolspeler. 
+
 ## Performance.now() dag 1
 > donderdag 27 oktober 2022
 
+Vandaag startte het web congres Performance.now(). Onze docent Krijn had vijf tickets voor enthousiaste studenten die wilde deelnemen. Ik was daar een van. 
+
 ## Performance.now() dag 2
 > vrijdag 28 oktober 2022
+
+De conferentie nam twee dagen in beslag, waarvan vandaag de laatste alweer was. 
+
+Ik heb veel op gestoken op het gebied van performance voor webpagina's. 
+
+<img width="1440" alt="Schermafbeelding 2022-11-07 om 14 44 42" src="https://user-images.githubusercontent.com/89298385/200325472-d219d66e-688b-4f8b-8f62-7f07ab46eab5.png">
+
