@@ -7,7 +7,7 @@
 ## Mid-term assessment voorbereiding
 > woensdag 2 november 2022
 
-## E.H.B.O · Eerste hulp bij obstakels
+## E.H.B.O · Eerste hulp bij opmaken
 > donderdag 3 november 2022
 
 ## Retrospect Sprint 3
