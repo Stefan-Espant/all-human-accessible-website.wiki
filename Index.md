@@ -35,8 +35,32 @@ Op de laatste afbeelding is de broncode te zien van de ui-settings, oftewel het 
 
 ### CSS
 
+In CSS heb ik een aantal default instellingen voor `kleur` en `font-size` aangemaakt voor de sectie `ui-settings`. 
+
+<img width="240" alt="Schermafbeelding 2022-11-08 om 13 47 56" src="https://user-images.githubusercontent.com/89298385/200571751-2a2b7f98-2e5a-4ca9-9532-53f081c0bcd7.png">
+<img width="240" alt="Schermafbeelding 2022-11-08 om 13 48 04" src="https://user-images.githubusercontent.com/89298385/200571752-492ee43d-90e8-4275-904e-32bc9df4a230.png">
+
+Zodra de gebruiker op een specifieke knop klikt, voegt javascript deze class toe in de `body` tag.
+
+<img width="240" alt="Schermafbeelding 2022-11-08 om 13 47 43" src="https://user-images.githubusercontent.com/89298385/200572626-5067e7a5-b7d2-4b1c-a38f-3918d5cdefa4.png">
+
 ### Javascript
 
+Zo ziet het systeem eruit in javascript van de verschillende functies.<br>
+In de onderstaande code wordt de functie alsvolgt uitgevoerd. Het id met de naam `fontIncrease` word in het document opgezocht. Hieraan word de functie `fontSize()` uitgevoerd. In Javascript bevindt zich een array die wisselt tussen de honderd en tweehonderd procent.
+
+<img width="640" alt="Schermafbeelding 2022-11-08 om 13 52 40" src="https://user-images.githubusercontent.com/89298385/200572997-d18bac50-a7bb-4704-a0a6-daede1b40005.png"><br>
+
+In deze code die het kleur contrast vergroot werkt het net even anders. De overeenkomst is hetzelfde dat de variabel `contrastTrigger` de `.contrast-trigger` op zoekt, maar in plaats van wisselen in javascript voegt hij in de `html` de class `.dark-contrast` toe in de `body`.
+
+<img width="440" alt="Schermafbeelding 2022-11-08 om 13 53 34" src="https://user-images.githubusercontent.com/89298385/200573001-80e8df84-d5f3-4f1f-b895-e187e132c924.png"><br>
+
+Tot slot had ik nog een functie toe te lichten. Dat was de functie van de feedback sectie. Ook hier weer zoekt javascript de `id` #emotion-group op en vervangt de inhoud met de inhoud in het javascript bestand.
+
+<img width="320" alt="Schermafbeelding 2022-11-08 om 13 53 41" src="https://user-images.githubusercontent.com/89298385/200573003-a703dc3c-0595-4c3b-ae2a-a3a8ab06b689.png"><br> 
+
+Voor de javascript wil ik mijn medestudent Luuk en docent Cyd bedanken voor de hulp en ontwikkeling van de bovenstaande code.
+Zij hebben het mede mogelijk gemaakt.
 
 ## Integreren
 
