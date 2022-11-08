@@ -18,6 +18,14 @@ Uit de vorige sprint kwam al goed naar voren welke knoppen er toegevoegd zouden 
 
 ## Bouwen
 
+<img width="360" alt="Schermafbeelding 2022-11-08 om 12 08 57" src="https://user-images.githubusercontent.com/89298385/200549622-333d6b16-0f42-41c6-81aa-ad007623343d.png">
+
+<img width="360" alt="Schermafbeelding 2022-11-08 om 12 08 57" src="https://user-images.githubusercontent.com/89298385/200549622-333d6b16-0f42-41c6-81aa-ad007623343d.png">
+
+<img width="360" alt="Schermafbeelding 2022-11-08 om 12 08 57" src="https://user-images.githubusercontent.com/89298385/200549622-333d6b16-0f42-41c6-81aa-ad007623343d.png">
+
+![Schermafbeelding 2022-11-08 om 12 09 43](https://user-images.githubusercontent.com/89298385/200549630-1b45a67d-4f05-4b75-bcbe-ecefab5d10d1.png)
+![Schermafbeelding 2022-11-08 om 12 10 31](https://user-images.githubusercontent.com/89298385/200549634-661d307e-b7a7-4c96-9e11-f1626c032fb9.png)
 
 
 ## Integreren
