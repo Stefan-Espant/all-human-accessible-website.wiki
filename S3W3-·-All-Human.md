@@ -32,10 +32,15 @@ Nog een tip die werd meegegeven is het fotograferen van de beoordeling voor mijz
 Vandaag stond volledig in het teken van het project in orde te maken. 
 Ik had deze dag gekozen om volop te testen en mijn product te valideren in de `html`.
 
+
+
 ## Retrospect Sprint 3
 > vrijdag 4 november 2022
 
 Vandaag was het dan zover: de sprint review bij de Opdrachtgever zelf. Met alle studenten en docent Krijn hadden we om 9:30 bij het hoofdkantoor van de Gemeente Amsterdam afgesproken en werden tien minuten later verwacht op de vierde verdieping van Vervoerregio Amsterdam. Daar zouden we in een vergaderruimte ons resultaat laten zien aan de klant en Amy van Academie van de stad. 
+
+<img width="1440" alt="Schermafbeelding 2022-11-08 om 11 24 31" src="https://user-images.githubusercontent.com/89298385/200540338-580359e3-4aba-4c7a-9034-8bdf0aa8bad5.png">
+
 
 's Middags kregen we een "we love web" sessie met informatie over WCAG van Hidde de Vries.
 Zo werd goed ontleed wat de verhouding in de wereld is van mensen met een beperking:
