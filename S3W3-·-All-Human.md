@@ -8,7 +8,9 @@ Deze theorie valt onder de dual coding methode,<br> een proces om beide hersenhe
 ## Gekke-dingen-namaak-dinsdag
 > dinsdag 1 november 2022
 
-Afgelopen dinsdag begon de tweede editie van Cyd's "Gekke dingen namaak dinsdag". 
+Afgelopen dinsdag begon de tweede editie van Cyd's "Gekke dingen namaak dinsdag". Zo kregen we een code voorgeschoteld hoe een mobiel menu te voorschijn kon komen door middel van `html`, `css` & `javascript`.
+
+Ook wist ze mij die dag te helpen met twee blokkades binnen javascript. Zo heeft ze twee knoppen werkend weten te maken om het kleurcontrast en tekst vergroting weten te laten werken.
 
 ## Mid-term assessment voorbereiding
 > woensdag 2 november 2022
