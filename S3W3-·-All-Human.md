@@ -37,4 +37,9 @@ Ik had deze dag gekozen om volop te testen en mijn product te valideren in de `h
 
 Vandaag was het dan zover: de sprint review bij de Opdrachtgever zelf. Met alle studenten en docent Krijn hadden we om 9:30 bij het hoofdkantoor van de Gemeente Amsterdam afgesproken en werden tien minuten later verwacht op de vierde verdieping van Vervoerregio Amsterdam. Daar zouden we in een vergaderruimte ons resultaat laten zien aan de klant en Amy van Academie van de stad. 
 
-'s Middags kregen we een "we love web" sessie met informatie over WCAG van Hidde de Vries
+'s Middags kregen we een "we love web" sessie met informatie over WCAG van Hidde de Vries.
+Zo werd goed ontleed wat de verhouding in de wereld is van mensen met een beperking:
+* 1 - 2% blind of visueel beperkt
+* 4% kleurenblindheid
+* 9% doof of audio beperkt
+* 15% analfabetisch of laaggeletterd
