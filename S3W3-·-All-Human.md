@@ -28,6 +28,7 @@ Nog een tip die werd meegegeven is het fotograferen van de beoordeling voor mijz
 
 ## E.H.B.O · Eerste hulp bij opmaken
 > donderdag 3 november 2022
+
 Vandaag stond volledig in het teken van het project in orde te maken. 
 Ik had deze dag gekozen om volop te testen en mijn product te valideren in de `html`.
 
