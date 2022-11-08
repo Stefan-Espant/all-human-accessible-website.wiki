@@ -64,5 +64,15 @@ Zij hebben het mede mogelijk gemaakt.
 
 ## Integreren
 
+Totaal heb ik negenentwintig updates uitgevoerd ter verbetering van de website.
+Via Actions in de browser kon ik het uploadproces goed volgen en wist ik wanneer deploy gereed was, mijn laatste versie gegarandeert live stond. 
 
 ## Testen
+
+Bij het valideren kwam bij alle pagina's op de volgende error uit. Het bleek dat ik in de subject="" attribuut spaties had gebruikt terwijl dat voor problemen had gezorgd. Ik stelde die vraag in onze Discord server in het kanaal code-vragen. Boudewijn kwam met de oplossing om in plaats van spaties %20 te gebruiken. Dit geeft uiteindelijk hetzelfde effect alleen werd dit volgens de validator als een erkende oplossing inderdaad gezien.
+
+<img width="1440" alt="Schermafbeelding 2022-11-02 om 17 01 02" src="https://user-images.githubusercontent.com/89298385/200577632-7a3caa18-a520-4106-afa0-cef45e983260.png">
+<img width="480" alt="Schermafbeelding 2022-11-08 om 14 35 49" src="https://user-images.githubusercontent.com/89298385/200578620-793f5960-bcfa-4356-96e9-719c2706becc.png">
+
+
+
