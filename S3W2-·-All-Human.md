@@ -27,7 +27,10 @@ Ze leerde ons vandaag hoe wij efficiënt code konden schrijven met de nieuwste f
 ## Kleur & contrast
 > woensdag 26 oktober 2022
 
-Op woensdag gingen we dieper op kleuren en contrast in. Om het web toegankelijker te maken op visueel gebied, is dit item een hoofdrolspeler. 
+Op woensdag gingen we dieper op kleuren en contrast in. Om het web toegankelijker te maken op visueel gebied, is dit item een hoofdrolspeler.
+Naast het gebruik van kleur, is het belangrijk een alternatief te geven. Behalve alleen een woord neer te zetten is het ook handig een icon, illustratie erbij te zetten. Dit geeft meer context want een plaatje zegt meer dan duizend worden.
+
+Terug naar het kleurgebruik. Want onderscheidende kleuren zijn cruciaal om de boodschap duidelijk te maken voor iedereen. Zo is het verstandig om de kleuren rood op groen en visa versa te vermijden. Het is een feit dat deze kleuren niet te combineren valt. Het is verstandig om de kleurencombinatie op voorhand eerst te testen op contrast, saturatie en lichtheid. Tevens is het gebleken dat een warme tint tegenover een koude goed werkt.
 
 ## Performance.now() dag 1
 > donderdag 27 oktober 2022
