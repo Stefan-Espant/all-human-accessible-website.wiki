@@ -13,8 +13,23 @@ Afgelopen dinsdag begon de tweede editie van Cyd's "Gekke dingen namaak dinsdag"
 ## Mid-term assessment voorbereiding
 > woensdag 2 november 2022
 
+Naar aanleiding van de aankomende mid-term assessments, kregen we nog een verheldering wat er van ons studenten verwacht word. 
+Voorafgaand moeten wij drie producten opleveren en afgerond hebben waaronder:
+* Het ontwikkeldocument
+* Feedpulse
+* Portfolio (Github)
+
+Tevens zijn de READme van alle taken en deeltaken in orde voor potentieel toekomstige werkegever, opdrachtgevers etc.
+
+Inleveren van het ontwikkeldocument, inclusief de broncode in mappen, vierentwintig uur van te voren in DLO van de HvA.
+Tot slot zijn alle pagina's van de wiki en sprints in orde voor de docenten. 
+
+Nog een tip die werd meegegeven is het fotograferen van de beoordeling voor mijzelf als student 
+
 ## E.H.B.O · Eerste hulp bij opmaken
 > donderdag 3 november 2022
+Vandaag stond volledig in het teken van het project in orde te maken. 
+Ik had deze dag gekozen om volop te testen en mijn product te valderen in de html.
 
 ## Retrospect Sprint 3
 > vrijdag 4 november 2022
