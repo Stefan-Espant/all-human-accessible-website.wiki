@@ -16,6 +16,8 @@ Sprint drie zal ook gekenmerkt worden door het veelvoudig bouwen en testen op to
 De schetsen die ik heb neergezet deze sprint waren nihil. 
 Uit de vorige sprint kwam al goed naar voren welke knoppen er toegevoegd zouden worden en dat ze deze sprint in het product verwerkt werden.
 
+[Ga naar de schetsen](https://github.com/Stefan-Espant/the-client-case/wiki/Index#ontwerpen)
+
 ## Bouwen
 
 ### HTML
