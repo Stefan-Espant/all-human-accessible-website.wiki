@@ -32,7 +32,7 @@ Naast het gebruik van kleur, is het belangrijk een alternatief te geven. Behalve
 
 Terug naar het kleurgebruik. Want onderscheidende kleuren zijn cruciaal om de boodschap duidelijk te maken voor iedereen. Zo is het verstandig om de kleuren rood op groen en visa versa te vermijden. Het is een feit dat deze kleuren niet te combineren valt. Het is verstandig om de kleurencombinatie op voorhand eerst te testen op contrast, saturatie en lichtheid. Tevens is het gebleken dat een warme tint tegenover een koude goed werkt.
 
-Er bestaat een tool die de contrast verhouding meet om te onderzoeken of jouw gekozen kleuren voldoen aan de WCAG richtlijnen van AA-niveau of AAA-niveau.
+Er bestaat een tool die de contrast verhouding meet om te onderzoeken of jouw gekozen kleuren voldoen aan de WCAG richtlijnen van AA- of AAA-niveau.
 
 [Ga naar de TPGi color contrast checker](https://www.tpgi.com/color-contrast-checker/)
 
