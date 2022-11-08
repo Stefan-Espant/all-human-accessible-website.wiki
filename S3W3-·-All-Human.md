@@ -29,7 +29,11 @@ Nog een tip die werd meegegeven is het fotograferen van de beoordeling voor mijz
 ## E.H.B.O · Eerste hulp bij opmaken
 > donderdag 3 november 2022
 Vandaag stond volledig in het teken van het project in orde te maken. 
-Ik had deze dag gekozen om volop te testen en mijn product te valderen in de html.
+Ik had deze dag gekozen om volop te testen en mijn product te valideren in de `html`.
 
 ## Retrospect Sprint 3
 > vrijdag 4 november 2022
+
+Vandaag was het dan zover: de sprint review bij de Opdrachtgever zelf. Met alle studenten en docent Krijn hadden we om 9:30 bij het pand van de Gemeente Amsterdam afgesproken en werden tien minuten later verwacht op de vierde verdieping van Vervoerregio Amsterdam. Daar zouden we in een vergaderruimte ons resultaat laten zien aan de klant en Amy van Academie van de stad. 
+
+'s Middags kregen we een we ♥ web sessie met informatie over WCAG van Hidde de Vries
